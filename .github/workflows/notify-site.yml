@@ -1,0 +1,32 @@
+name: Notify site
+
+# Lives in the PUBLIC repo trinacria-tech/manifesto (copy to .github/workflows/).
+# On merge to master it pings the private site repo, which re-bakes manifesto.md
+# into the deployed page. Runs on push (post-merge) only, so fork PRs never see
+# the secret.
+
+on:
+  push:
+    branches: [master]
+    paths: [manifesto.md]
+  workflow_dispatch:
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch manifesto-updated to the site repo
+        env:
+          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+          # SITE_REPO secret = the private site repo path, e.g. owner/repo.
+          # Kept in a secret so the public workflow never names it (and it is
+          # masked in the Actions logs).
+          SITE_REPO: ${{ secrets.SITE_REPO }}
+        run: |
+          set -euo pipefail
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${SITE_REPO}/dispatches" \
+            -d '{"event_type":"manifesto-updated"}'
