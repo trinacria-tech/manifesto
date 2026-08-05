@@ -10,4 +10,4 @@ Chi sostiene la community non decide chi parla. Sul palco si sale per valore tec
 
 ## [03] Non tolleriamo l'intolleranza
 
-Questo spazio è di chi lo abita, e lo è allo stesso modo per tutte le persone: non si discrimina per genere, origine, orientamento, età, disabilità, religione o percorso tecnico — e non si tollera l'intolleranza, perché il rispetto qui è la condizione per esserci, non un'opinione tra le altre. Nessuna competenza tecnica compra un'eccezione. Allo stesso modo nessuno ci mette la firma sopra: non siamo affiliati a nessun partito, a nessuna azienda, a nessuna istituzione, e chi ci sostiene non compra la nostra voce.
+Questo spazio è di chi lo abita, e lo è allo stesso modo per tutte le persone: non si discrimina per genere, origine, orientamento, età, disabilità, religione o percorso tecnico — e non si tollera l'intolleranza, perché il rispetto qui è la condizione per esserci, non un'opinione tra le altre. Nessuna competenza tecnica compra un'eccezione. Allo stesso modo nessuno ci mette la firma sopra: non siamo affiliati a nessun partito, a nessuna azienda, a nessuna istituzione, e chi ci sostiene non compra la nostra voce
