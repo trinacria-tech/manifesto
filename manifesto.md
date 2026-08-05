@@ -1,9 +1,5 @@
 # Manifesto
 
-> Due regole. Non valori: vincoli che si può dimostrare di aver violato.
-> Il test per ogni riga è uno: *si può dimostrare che non l'abbiamo rispettata?*
-> Se no, è tono — e si taglia.
-
 ## [01] Hub in Sicilia, nodi nel mondo
 
 Costruiamo qui perché la Sicilia diventi un hub di tecnologia e cybersicurezza, non un posto da cui si parte. Essere distribuiti è forza, non problema: chi lavora a Catania, Milano, Berlino o New York è un nodo della stessa rete, e la rete converge sull'isola. Quindi: eventi in Sicilia, calendario pubblico, programma deciso da qui, palco aperto a prescindere da dove vivi.
